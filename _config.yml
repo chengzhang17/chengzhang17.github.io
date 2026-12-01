@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Chengzhang Li"
 title_separator          : "-"
 name                     : &name "Chengzhang Li"
-description              : &description "Research Scientist at NSF AI-EDGE Institute, OSU"
+description              : &description "Associate Professor of Computer Science, SJTU"
 url                      : https://chengzhang17.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "chengzhang17.github.io"
@@ -82,8 +82,8 @@ analytics:
 author:
   name             : "Chengzhang Li"
   avatar           : "profile1.jpg"
-  bio              : "Research Scientist at NSF AI-EDGE Institute, OSU"
-  location         : "Columbus, OH, USA"
+  bio              : "Associate Professor of Computer Science, SJTU"
+  location         : "Shanghai, China"
   employer         :
   pubmed           : 
   googlescholar    : "http:/scholar.google.com/citations?user=gR5PFNMAAAAJ&hl=en"
