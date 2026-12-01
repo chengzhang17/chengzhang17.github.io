@@ -19,9 +19,9 @@ Education
 Work experience
 ======
 
-* 2026--present: Associate Professor of Computer Science, Shanghai JiaoTong University, Shanghai
+* 2026--present: Associate Professor of Computer Science, SJTU
 * 2024--2025: Research Scientist, AI-EDGE Institute, OSU
-* 2023--2024: Postdoc, ECE, OSU. Supervisor: Prof. Ness Shroff
+* 2023--2024: Postdoc, ECE, OSU
 * Summer 2022: 5G Software Engineer at NVIDIA Corporation, Santa Clara, CA
 
   
