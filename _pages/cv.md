@@ -9,32 +9,28 @@ redirect_from:
 
 {% include base_path %}
 
-[Download my full CV here](http://chengzhang17.github.io/files/CV_Chengzhang.pdf)
 
 Education
 ======
-* B.S. in Electronic Engineering, Tsinghua University, 2017
+* B.S. in Electronics Engineering, Tsinghua University, 2017
 * M.S. in Computer Engineering, Virginia Tech, 2020
 * Ph.D in Computer Engineering, Virginia Tech, 2022
 
 Work experience
 ======
-* 2024--Present: Research Scientist, AI-EDGE Institute, OSU
+
+* 2026--present: Associate Professor of Computer Science, Shanghai JiaoTong University, Shanghai
+* 2024--2025: Research Scientist, AI-EDGE Institute, OSU
 * 2023--2024: Postdoc, ECE, OSU. Supervisor: Prof. Ness Shroff
 * Summer 2022: 5G Software Engineer at NVIDIA Corporation, Santa Clara, CA
 
   
-Skills
-======
-* Languages:  Matlab, Python, C/C++
-* Skills: NVIDIA CUDA
-
   
 Teaching
 ======
- * Teaching Assistant，ECE 2704 Signal & Systems, Virginia Tech, Fall 2017 & Spring 2018 
+ * Math Foundation in Computer Science, CS2304, Shanghai JiaoTong University, 2027 Spring
   
 Services
 ======
 * Reviewer: IEEE/ACM ToN, IEEE TIT, IEEE TWC, IEEE TNSE, IEEE ISIT, IEEE Comm. Magazine, AAAI AI Magazine, Nature Scientific Reports
-* Conference TPC: IEEE INFOCOM 2025, 2024
+* Conference TPC: IEEE INFOCOM 2024--2027, ACM MobiHoc 2026, IEEE ICDCS 2026, DSAFAA 2027 
